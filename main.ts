@@ -32,9 +32,10 @@ const FORMULA = [
 ].join("\n");
 
 const MAX_CHARS = 1000;
+const MIN_CHARS = 1;
 
 const length = [...FORMULA].length; // code-point count, as the gate counts characters
-if (length < 1 || length > MAX_CHARS) {
+if (length < MIN_CHARS || length > MAX_CHARS) {
   throw new Error(
     `formula is ${length} characters, must be 1-${MAX_CHARS}`,
   );
